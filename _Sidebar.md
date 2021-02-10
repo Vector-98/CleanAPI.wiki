@@ -1,7 +1,6 @@
-### Preferences
-***
+[[_TOC_]]
+## Preferences
 
-### SRO Search
-***
+## SRO Search
 
-### Line Buttons
+## Line Buttons
